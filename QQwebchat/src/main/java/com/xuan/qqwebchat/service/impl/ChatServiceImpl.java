@@ -13,7 +13,7 @@ import java.util.concurrent.ConcurrentHashMap;
 
 @Service
 public class ChatServiceImpl implements ChatService {
-
+    //private static final String USER_ID = "userId";
     // 在线用户
     public static final Map<String, Session> ONLINE_USERS = new ConcurrentHashMap<>();
     // 离线消息
