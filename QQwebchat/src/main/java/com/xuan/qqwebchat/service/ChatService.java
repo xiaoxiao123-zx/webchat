@@ -5,5 +5,5 @@ import jakarta.websocket.Session;
 public interface ChatService {
     void login(String userId, Session session);
     void logout(String userId);
-    void sendToUser(String toUserId, String message);
+    void sendMessage(String fromUserId, String toUserId, String content, String msgType);
 }
